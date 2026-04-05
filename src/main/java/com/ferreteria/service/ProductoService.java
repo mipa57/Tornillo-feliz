@@ -1,4 +1,4 @@
-package com.ferreteria.tornillo_feliz.service;
+package com.ferreteria.service;
 
 public class ProductoService {
     

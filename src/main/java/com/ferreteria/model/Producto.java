@@ -1,9 +1,8 @@
-package com.ferreteria.tornillo_feliz.model;
-
-import java.time.LocalDateTime;
+package com.ferreteria.model;
 
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
+import java.time.LocalDateTime;
 
 @Document(collection = "productos")
 public class Producto {
