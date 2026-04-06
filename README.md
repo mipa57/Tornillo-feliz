@@ -334,7 +334,7 @@ https://img.shields.io/tokei/lines/github/mipa57/Tornillo-feliz
 
     Frontend web completo
 
-📞 Contacto
+📞 Contacto 3012475687
 
 ¿Preguntas o sugerencias? Abre un issue en GitHub.
 
